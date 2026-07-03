@@ -130,6 +130,5 @@ Diseñé estructuras de datos y flujos de persistencia en SQL Server para un sis
 
 ## Contacto
 
-GitHub: [IsaiHD](https://github.com/IsaiHD)  
 LinkedIn: [isaiurbina](https://www.linkedin.com/in/isaiurbina)  
 Email: isaiurbina.02@gmail.com
