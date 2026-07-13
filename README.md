@@ -66,59 +66,6 @@ Mi trabajo se centra en transformar datos crudos en información confiable para 
 ![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat&logo=jupyter&logoColor=white)
 ![Looker Studio](https://img.shields.io/badge/Looker%20Studio-4285F4?style=flat&logo=looker&logoColor=white)
 
-## Proyectos destacados
-
-### Financial Risk Data Platform
-
-Plataforma de datos para análisis de riesgo financiero bancario en Chile, desarrollada como un pipeline ELT end-to-end.
-
-El proyecto incluye extracción automatizada de datos públicos desde la API de la CMF, almacenamiento de datos crudos en Google Cloud Storage, carga idempotente en BigQuery, modelado por capas y construcción de un dashboard ejecutivo en Looker Studio.
-
-Tecnologías principales:
-
-- Python
-- Apache Airflow
-- Docker
-- Google Cloud Storage
-- BigQuery
-- Dataform
-- SQL
-- Terraform
-- Looker Studio
-
-### Sistema de Machine Learning Generalizable
-
-Sistema de Machine Learning desarrollado en Python con una arquitectura flexible, capaz de entrenarse con distintos conjuntos de datos estructurados sin modificar el pipeline central.
-
-Fue aplicado en análisis de riesgos geológicos reales, alcanzando un 94% de precisión en clasificación.
-
-Tecnologías y conceptos aplicados:
-
-- Python
-- Procesamiento de datos estructurados
-- Feature Engineering
-- Validación cruzada
-- Métricas de clasificación
-- Precision, Recall y F1-score
-
-### Sistema de Gestión con Arquitectura de Datos en Tiempo Real
-
-Sistema orientado al modelado de datos relacional y sincronización en tiempo real utilizando Supabase y PostgreSQL.
-
-El proyecto considera modelado de base de datos, triggers y lógica de negocio sobre PostgreSQL.
-
-## Experiencia
-
-### Banco BICE  
-**Desarrollador Backend**
-
-Participé en la integración y consumo de servicios de Google Cloud Platform para procesamiento y transformación de datos a escala empresarial. También automaticé flujos comerciales mediante Salesforce Apex y colaboré en soluciones de datos bajo estándares de seguridad bancaria.
-
-### SILS  
-**Desarrollador Backend**
-
-Diseñé estructuras de datos y flujos de persistencia en SQL Server para un sistema de gestión de tickets. Además, implementé endpoints RESTful en Golang para consulta y análisis de datos operacionales.
-
 ## Actualmente profundizando en
 
 - Arquitecturas modernas de datos en cloud
